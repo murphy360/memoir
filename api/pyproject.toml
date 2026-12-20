@@ -9,7 +9,7 @@ dependencies = [
   "alembic==1.20.1",
   "argon2-cffi==25.1.0",
   "email-validator==2.4.0",
-  "fastapi==0.166.0",
+  "fastapi==0.168.1",
   "httpx==0.29.0",
   # The MCP server (app/agents/server.py): Streamable HTTP, mounted on the API.
   "mcp==2.3.0",
@@ -17,12 +17,12 @@ dependencies = [
   "pydantic==2.14.4",
   "pydantic-settings==2.16.4",
   "sqlalchemy==2.1.10",
-  "uvicorn[standard]==0.56.0",
+  "uvicorn[standard]==0.57.0",
 ]
 
 [project.optional-dependencies]
 # Installed in the `test` image target, where CI runs the tests and the lint.
-test = ["httpx2==2.18.1", "pytest==9.2.0", "ruff==0.17.6"]
+test = ["httpx2==2.18.1", "pytest==9.2.0", "ruff==0.17.7"]
 
 [project.scripts]
 memoir-cli = "app.cli:main"

@@ -42,7 +42,7 @@ jobs:
           format-check: true
           # web/ pins no ruff: name the api's pin (api/pyproject.toml), so that every ruff version the project names
           # is the same one (check-ruff-version). Move it with that pin.
-          ruff-version: "0.17.6"
+          ruff-version: "0.17.7"
 
   deploy:
     # The production compose file (deploy/compose.yml) must stay valid.
